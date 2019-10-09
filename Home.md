@@ -1,8 +1,4 @@
-![icon-512x512](/uploads/eafed5f61a4f7fa38924d09a7300e5da/icon-512x512.png)
-
 ## Índice
-
-[Configurando o composer](composer)
 
 [Page Cache](page-cache)
 

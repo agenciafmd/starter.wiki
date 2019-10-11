@@ -106,6 +106,7 @@ do desenvolvimento.
 - [ ] Compatibilidade do site no Firefox.
 - [ ] Compatibilidade nas resoluções `1366x768`, `360x640`, `1920x1080`,
       `1600x900`, `1440x900`, `1280x900` <sup>2</sup>
+- [ ] Rodar `npm run prod`.
 
 > 1. Para validar o **carregamento das fontes**, desligue a fonte da
 > máquina e recarregue a página.

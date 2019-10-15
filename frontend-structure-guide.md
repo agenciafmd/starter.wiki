@@ -4,6 +4,30 @@ Essa página tem como objetivo sugerir de uma ordem de processos e também
 ser um guia para solução de possíveis contratempos durante o
 desenvolvimento dos projetos.
 
+## Criar o projeto a partir do template da F&MD
+
+Para criar os projetos de sites e landing pages na F&MD utilizamos o
+processo de
+[*Scaffolding*](https://en.wikipedia.org/wiki/Scaffold_(programming))
+que visa economizar tempo inicial de configuração do projeto e tempo de
+desenvolvimento, por conter as partes que são sempre utilizadas.
+ 
+Podemos criar os projetos de duas maneiras, *com* ou *sem*
+[Laravel](https://laravel.com/).
+
+Os projetos **COM** Laravel são os que utilizaremos algum recurso do
+backend *(Geralmente os Sites)*, como banco de dados, formulários, áreas
+gerenciáveis, etc.
+
+> `composer create-project agenciafmd/starter:dev-master
+> nome-do-projeto`
+
+Já os projetos **SEM** Laravel são os utilizaremos somente o frontend
+*(Geralmente as Landing Pages - LPs)*.
+
+> `composer create-project agenciafmd/starter-lp:dev-master
+> nome-do-projeto`
+
 ## Tematização
 
 ### Nomear cores
@@ -122,6 +146,3 @@ do desenvolvimento.
 
 Solicitar a chave pro pessoal do Marketing pra adiantar pro pessoal do
 backend
-
-
-

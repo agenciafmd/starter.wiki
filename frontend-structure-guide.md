@@ -19,14 +19,13 @@ Os projetos **COM** Laravel são os que utilizaremos algum recurso do
 backend *(Geralmente os Sites)*, como banco de dados, formulários, áreas
 gerenciáveis, etc.
 
-> `composer create-project agenciafmd/starter:dev-master
-> nome-do-projeto`
+`composer create-project agenciafmd/starter:dev-master nome-do-projeto`
 
 Já os projetos **SEM** Laravel são os utilizaremos somente o frontend
 *(Geralmente as Landing Pages - LPs)*.
 
-> `composer create-project agenciafmd/starter-lp:dev-master
-> nome-do-projeto`
+`composer create-project agenciafmd/starter-lp:dev-master
+nome-do-projeto`
 
 ## Tematização
 

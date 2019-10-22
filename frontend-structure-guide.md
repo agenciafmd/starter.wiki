@@ -4,6 +4,18 @@ Essa página tem como objetivo sugerir de uma ordem de processos e também
 ser um guia para solução de possíveis contratempos durante o
 desenvolvimento dos projetos.
 
+- [Criar projeto](#criar-o-projeto-a-partir-do-template-da-fmd)
+- [Tematização](#tematização)
+    - [Nomear cores](#nomear-cores)
+    - [Mapear cores nas variáveis do Bootstrap](#mapear-cores-nas-variáveis-do-bootstrap)
+    - [Mapear/Instalar fontes no projeto](#mapear-fontes)
+    - [Mapear variaveis para geração do `@font-face`](#mapear-variaveis-para-geração-do-font-face)
+    - [Mapear fontes nos arrays (maps) de fontes do projeto - `$project-fonts`](#mapear-fontes-nos-arrays-maps-de-fontes-do-projeto---project-fonts)
+    - [Sobrescrever as variáveis do bootstrap](#Sobrescrever-as-variaveis-do-bootstrap)
+- [Checklist](#checklist)
+- [Features complementares](#features-complementares)
+  -   [Tag Manager](#tag-manager)
+
 ## Criar o projeto a partir do template da F&MD
 
 Para criar os projetos de sites e landing pages na F&MD utilizamos o

@@ -18,6 +18,8 @@
 
 [Guia de estruturação de projetos](frontend-structure-guide)
 
+[Bizarrices do frontend](frontend-tricks)
+
 ## Gitlab
 
 [Boas práticas no repositório](gitlab)

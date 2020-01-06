@@ -169,3 +169,7 @@ do desenvolvimento.
 
 Solicitar a chave pro pessoal do Marketing pra adiantar pro pessoal do
 backend
+
+### Redes sociais
+
+Ao criar links com redirecionamento para redes sociais, adicionar a cada um o id correspondente. Isso ajudará o Marketing na hora de captar informações quando houver o evento de click.

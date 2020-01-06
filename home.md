@@ -1,4 +1,4 @@
-## Índice
+## Geral
 
 [Page Cache](page-cache)
 

@@ -5,6 +5,8 @@ ser um guia para solução de possíveis contratempos durante o
 desenvolvimento dos projetos.
 
 - [Criar projeto](#criar-o-projeto-a-partir-do-template-da-fmd)
+- [Recomendações](#recomendacoes)
+  -   [Tamanho de arquivos no repositório](#tamanho-de-arquivos-no-repositorio)
 - [Tematização](#tematização)
     - [Nomear cores](#nomear-cores)
     - [Mapear cores nas variáveis do Bootstrap](#mapear-cores-nas-variáveis-do-bootstrap)
@@ -38,6 +40,16 @@ Já os projetos **SEM** Laravel são os utilizaremos somente o frontend
 
 `composer create-project agenciafmd/starter-lp:dev-master
 nome-do-projeto`
+
+## Recomendações
+
+### Tamanho de arquivos no repositório
+
+Antes de subir o projeto no repositório é muito importante revisar o
+tamanho de arquivos (principalmente as imagens e videos), pois uma vez o
+arquivo grande no repositório, cria-se o histórico de versão, portanto
+mesmo que venhamos a diminuir o tamanho do arquivo, o histórico mantém
+uma cópia do original para fins de rollback.
 
 ## Tematização
 

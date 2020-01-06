@@ -5,15 +5,16 @@ ser um guia para solução de possíveis contratempos durante o
 desenvolvimento dos projetos.
 
 - [Criar projeto](#criar-o-projeto-a-partir-do-template-da-fmd)
-- [Recomendações](#recomendacoes)
-  -   [Tamanho de arquivos no repositório](#tamanho-de-arquivos-no-repositorio)
+- [Recomendações](#recomendações)
+  -   [Tamanho de arquivos no repositório](#tamanho-de-arquivos-no-repositório)
 - [Tematização](#tematização)
     - [Nomear cores](#nomear-cores)
     - [Mapear cores nas variáveis do Bootstrap](#mapear-cores-nas-variáveis-do-bootstrap)
     - [Mapear/Instalar fontes no projeto](#mapear-fontes)
-    - [Mapear variaveis para geração do `@font-face`](#mapear-variaveis-para-geração-do-font-face)
+  -   [Mapear variáveis para geração do `@font-face`](#mapear-variáveis-para-geração-do-font-face)
     - [Mapear fontes nos arrays (maps) de fontes do projeto - `$project-fonts`](#mapear-fontes-nos-arrays-maps-de-fontes-do-projeto---project-fonts)
-    - [Sobrescrever as variáveis do bootstrap](#Sobrescrever-as-variaveis-do-bootstrap)
+    - [Sobrescrever as variáveis do bootstrap](#sobrescrever-as-variáveis-do-bootstrap)
+- [Componentes](#componentes)
 - [Checklist](#checklist)
 - [Features complementares](#features-complementares)
   -   [Tag Manager](#tag-manager)
@@ -73,7 +74,7 @@ do bootstrap no arquivo `resources/sass/bootstrap/_variables.scss`.
 
 > $primary: $cornflower-blue;
 
-### Mapear fontes
+### Mapear/Instalar fontes no projeto
 
 Olhar no projeto quais fontes são usadas e converter para o formato
 `.woff2` (formato mais otimizado para web, mais performático e mais
@@ -84,7 +85,7 @@ Algumas sugestões de sites para conversão de fontes:
 - [Transfonter](https://transfonter.org/)
 - [Convertio](https://convertio.co/pt/font-converter/)
 
-### Mapear variaveis para geração do `@font-face`
+### Mapear variáveis para geração do `@font-face`
 
 Pegar os arquivos convertidos e posicionar na pasta `resources/fonts`.
 
@@ -143,6 +144,14 @@ sobrescrevendo as mesmas variáveis dentro do nosso arquivo de variáveis
 Isso, além de otimizarmos o desenvolvimento, irá gerar uma visão macro
 do projeto, entendendo possíveis pontos de atenção antes mesmo do início
 do desenvolvimento.
+
+## Componentes
+
+Os componentes personalizados do frontend seguem a mesma forma de pensar
+do bootstrap.
+
+Primeiro cria-se a estrutura padrão com suas variações `sm` e `lg` e
+depois suas variações de estilo (cor de fundo, contorno...).
 
 ## Checklist
 

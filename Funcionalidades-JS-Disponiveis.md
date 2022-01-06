@@ -33,10 +33,10 @@ ___
 
 # Componentes
 
-- [Fancybox (Modal para vídeos e galeria de imagens)](#Fancybox)
-- [F&MD Header (Cabeçalho e Navegação)](#F&MD-Header)
-- [Lax JS (Animações)](#F&MD-Header)
-- [Swiper](#Swiper)
+- [Fancybox (Modal para vídeos e galeria de imagens)](#fancybox-modal-para-v%C3%ADdeos-e-galeria-de-imagens)
+- [F&MD Header (Cabeçalho e Navegação)](#fmd-header-cabeçalho-e-navegação)
+- [Lax JS (Animações)](#lax-js-animações)
+- [Swiper](##swiper-slidercarrossel)
 
 ## [Fancybox](http://fancyapps.com/fancybox/3) (Modal para vídeos e galeria de imagens)
 
@@ -79,10 +79,10 @@ Inicializa o slider com as configurações padrão do projeto.
 
 # Helpers
 
-- [Validadores de CPF e CNPJ](#Validadores de CPF e CNPJ)
-- [Utilitários de formulário](#Utilitários de formulário)
-- [Interação de usuários](#Interação de usuários)
-- [Utilitários de UTM](#Utilitários de UTM)
+- [Validadores de CPF e CNPJ](#validadores-de-cpf-e-cnpj)
+- [Utilitários de formulário](#utilitários-de-formulário)
+- [Interação de usuários](#interação-de-usuários)
+- [Utilitários de UTM](#utilitários-de-utm)
 
 ## Validadores de CPF e CNPJ
 

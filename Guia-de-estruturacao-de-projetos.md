@@ -1,8 +1,4 @@
-# Guia de estruturação de projetos
-
-Essa página tem como objetivo sugerir de uma ordem de processos e também
-ser um guia para solução de possíveis contratempos durante o
-desenvolvimento dos projetos.
+Essa página visa ser um guia para a estruturação de front-end dos projetos.
 
 - [Criar projeto](#criar-o-projeto-a-partir-do-template-da-fmd)
 - [Recomendações](#recomendações)

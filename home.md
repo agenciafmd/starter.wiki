@@ -14,11 +14,11 @@
 
 [Estrutura de arquivos](frontend-structure)
 
-[Estrutura do Trello](frontend-trello-structure)
+[Guia de estruturação de projetos](Guia-de-estruturacao-de-projetos)
 
-[Guia de estruturação de projetos](frontend-structure-guide)
+[Bizarrices do frontend](Bizarrices-do-frontend)
 
-[Bizarrices do frontend](frontend-tricks)
+[Funcionalidades JS Disponíveis](Funcionalidades-JS-Disponiveis)
 
 ## Gitlab
 

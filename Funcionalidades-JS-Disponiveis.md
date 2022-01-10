@@ -48,7 +48,7 @@ Localizado em `resources/js/components/fancybox.js`
 
 ## F&MD Header (Cabeçalho e Navegação)
 
-### `setupFmdHeader()`
+### `setupFmdHeader()` - habilitado por padrão
 
 Controla o comportamento de esconde e mostra da barra de cabeçalho/navegação do
 site.
@@ -209,7 +209,7 @@ dessa funcionalidade, o `.js-cellphone-validate`;
 Configura o validador de número fixo brasileiro para o seletor padrão dessa
 funcionalidade, o `.js-phone-validate`;
 
-### `initializeFormHelpers()`
+### `initializeFormHelpers()` - habilitado por padrão
 
 Inicializa os helpers e validadores padrão dos formulários.
 
@@ -241,7 +241,7 @@ throttle(fn, 1000);
 
 ## Utilitários de UTM
 
-### `setupUtmHelpers()`
+### `setupUtmHelpers()`  - habilitado por padrão
 
 Configura o recebimento, captura e inserção de Cookies de trackeamento UTM
 presentes na URL.
@@ -263,15 +263,15 @@ tamanho, pintura e renderização da página.
 
 ### `setupStateCityOptions()`
 
-### `setupServiceWorker()`
+### `setupServiceWorker()` - habilitado por padrão
 
-### `preventInvalidFormSubmit()`
+### `preventInvalidFormSubmit()` - habilitado por padrão
 
 ### `disableButtonOnSubmit(form)`
 
-### `setupSmoothScroll()`
+### `setupSmoothScroll()` - habilitado por padrão
 
-### `verifyUserAgent()`
+### `verifyUserAgent()` - habilitado por padrão
 
 ### `onChangeSelectLink()`
 
@@ -281,7 +281,7 @@ tamanho, pintura e renderização da página.
 
 ### `isSafari()`
 
-### `setupInputMasks()`
+### `setupInputMasks()` - habilitado por padrão
 
 ### `setupCepSearch()`
 
@@ -291,7 +291,7 @@ tamanho, pintura e renderização da página.
 
 ### `setupAnchorReloadPrevention()`
 
-### `setupInfiniteScroll()`
+### `setupInfiniteScroll()` - habilitado por padrão
 
 ### `setupShareWindow()`
 
@@ -299,11 +299,11 @@ tamanho, pintura e renderização da página.
 
 ### `insertCopyrightYear()`
 
-### `setupLivewire()`
+### `setupLivewire()` - habilitado por padrão
 
 ### `setupClipboardJS()`
 
-### `setupShareAPI()`
+### `setupShareAPI()` - habilitado por padrão
 
 ### `setupDataLayerEventClickButton()`
 

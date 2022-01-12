@@ -261,50 +261,123 @@ tamanho, pintura e renderização da página.
 
 ### `getThemeVariables()`
 
+Entrega os mesmos valores de variáveis que temos no arquivo de tema do
+Bootstrap, porém no JS, facilitando a manutenção do tema do projeto.
+
 ### `setupStateCityOptions()`
+
+Cria os `options` com os estados do Brasil para os `select`s que tenham o
+seletor padrão `.js-state` e configura para que quando o usuário selecionar um
+estado, o `select` de cidades seja preenchido automaticamente de acordo com o
+estado selecionado.
 
 ### `setupServiceWorker()` - habilitado por padrão
 
-### `preventInvalidFormSubmit()` - habilitado por padrão
+Configura o Service Worker do projeto. No momento temos apenas as configurações
+de PWA mapeadas.
 
-### `disableButtonOnSubmit(form)`
+### `preventInvalidFormSubmit()` - habilitado por padrão e usado somente quando não usamos Livewire
+
+Bloqueia a reload da página quando um formulário é submetido. É nesse momento
+que as validações são executadas, o scroll para o primeiro erro encontrado no
+formulário (caso exista), bloqueio do botão de submissão até que a validação
+seja feita e a inserção de classes de campo inválido caso o formulário tenha
+sido preenchido no servidor.
+
+### `disableButtonOnSubmit(form)` - usado somente quando não usamos Livewire
+
+Desabilita o botão de submissão do formulário adicionando o atributo disabled e
+as classes de loading.
 
 ### `setupSmoothScroll()` - habilitado por padrão
 
+Adiciona uma animação de scroll suavizada para todos os elementos `a` que
+tiverem a classe `.js-scroll-top`.
+
 ### `verifyUserAgent()` - habilitado por padrão
+
+Estiliza a barra de scroll do Windows e Linux para não ficar com o estilo padrão
+do sistema.
 
 ### `onChangeSelectLink()`
 
-### `setupSelect2()`
+Recarrega a página quando seleciona um novo valor nos `select`s que tenham o
+seletor padrão `.js-onchange`. Geralmente utilizado nas LPs ou sites que tenham
+filtros estáticos (sem dinamismo por parte do backend).
+
+### `setupSelect2()` - [Select2](https://select2.org/) (selects pesquisáveis)
+
+Inicializa o plugin Select 2 para os `select`s que tenham o seletor padrão
+`.js-select2`.
 
 ### `getBrowser()`
 
+Retorna se o usuário está utilizando o navegador `Chrome` ou `Safari`.
+
 ### `isSafari()`
+
+Testa e retorna um `boolean` se o usuário está utilizando o navegador Safari.
 
 ### `setupInputMasks()` - habilitado por padrão
 
+Configura máscaras de input de formulários.
+
+- `.js-mask-phone`: Máscara de telefone/celular
+- `.js-mask-cpf`: Máscara de CPF
+- `.js-mask-cnpj`: Máscara de CNPJ
+- `.js-mask-cpfcnpj`: Máscara de CPF e CNPJ (alterna conform o usuário digita)
+- `.js-mask-cep`: Máscara de CEP
+- `.js-mask-money`: Máscara de valor monetário (R$)
+- `.js-mask-date`: Máscara de data (como atualmente os navegadores implementam
+  por padrão, talvez seja interessante remover essa funcionalidade)
+
 ### `setupCepSearch()`
+
+Adiciona endereço no formulário automaticamente quando o usuário remover o foco
+do input de seletor `.js-zipcode`.
 
 ### `setupPopover()`
 
+Inicializa a funcionalidade de Popover do Bootstrap.
+
 ### `setupTooltip()`
+
+Inicializa a funcionalidade de Tooltip do Bootstrap.
 
 ### `setupAnchorReloadPrevention()`
 
+Bloqueia o reload da página para links que tenham o valor `#`. Geralmente
+utilizado durante o desenvolvimento inicial das páginas.
+
 ### `setupInfiniteScroll()` - habilitado por padrão
 
-### `setupShareWindow()`
-
-### `setupSideDrawer()`
+Configura e inicializa o plugin [Infinite Scroll](https://infinite-scroll.com).
 
 ### `insertCopyrightYear()`
 
+Adiciona texto de direito reservados no footer dentro do elemento que tiver o
+seletor `.js-copyright-container`.
+
 ### `setupLivewire()` - habilitado por padrão
+
+Inicializa o plugin de formulários assíncronos do Laravel, o Livewire
 
 ### `setupClipboardJS()`
 
+Configura e inicializa _copy to clipboard_. Como é uma funcionalidade
+dificilmente utilizada, precisamos intalar o plugin com o
+comando `npm install clipboard --save`.
+
 ### `setupShareAPI()` - habilitado por padrão
+
+Configura a iniciliza a janela de compartilhamento do conteúdo nos elementos que
+tenham o seletor padrão `.js-btn-share`.
 
 ### `setupDataLayerEventClickButton()`
 
+Adiciona um valor no data layer para os elementos que tenham o
+seletor `. js-btn-data-layer`
+
 ### `getDataLayerOptions(options)`
+
+Cria e obtém o objeto com as configurações do Data Layer. 

@@ -83,6 +83,7 @@ Inicializa o slider com as configurações padrão do projeto.
 - [Utilitários de formulário](#utilitários-de-formulário)
 - [Interação de usuários](#interação-de-usuários)
 - [Utilitários de UTM](#utilitários-de-utm)
+- [Utilitários de Data Layer](#utilitários-de-data-layer)
 
 ## Validadores de CPF e CNPJ
 
@@ -249,6 +250,46 @@ presentes na URL.
 Exemplo:
 `https://fmd.ag?utm_source=instagram&utm_campaign=estamos+contratanto`
 
+## Utilitários de Data Layer
+
+### `setupDataLayerEventClickButton()`
+
+Configura, nos elementos selecionados, a criação e a atualização do **Data
+Layer**
+a partir de um evento de clique. Caso seja necessário alterar a `action` do **
+Data Layer**, é utilizado o atributo no elemento
+clicado `data-fmd-datalayer-action`.
+
+Exemplo:
+
+```html
+
+<a href="//fmd.ag"
+   class="js-btn-data-layer"
+   data-fmd-datalayer-action="newAction"></a>
+```
+
+#### Seletor:
+
+`.js-btn-data-layer`
+
+### `genarateDataLayerEvent(options)`
+
+Cria um objeto com as configurações básicas de um evento de **Data Layer**, 
+podendo receber novos valores ou sobreescrever os valores básicos a partir 
+do parâmetro `options`.
+
+#### Parâmetros:
+
+- options: `DataLayerEvent`;
+
+### `updateDataLayer(dataToBePushed)`
+
+Atualiza o **Data Layer** com o novo evento/variável.
+
+#### Parâmetros:
+
+- dataToBePushed: `DataLayerEvent`;
 
 [//]: # (TODO: Precisamos separar as funções nos devidos contextos)
 
@@ -372,12 +413,3 @@ comando `npm install clipboard --save`.
 
 Configura a iniciliza a janela de compartilhamento do conteúdo nos elementos que
 tenham o seletor padrão `.js-btn-share`.
-
-### `setupDataLayerEventClickButton()`
-
-Adiciona um valor no data layer para os elementos que tenham o
-seletor `. js-btn-data-layer`
-
-### `getDataLayerOptions(options)`
-
-Cria e obtém o objeto com as configurações do Data Layer. 

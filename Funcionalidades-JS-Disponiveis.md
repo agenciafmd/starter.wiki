@@ -273,7 +273,7 @@ Exemplo:
 
 `.js-btn-data-layer`
 
-### `genarateDataLayerEvent(options)`
+### `generateDataLayerEvent(options)`
 
 Cria um objeto com as configurações básicas de um evento de **Data Layer**, 
 podendo receber novos valores ou sobreescrever os valores básicos a partir 
